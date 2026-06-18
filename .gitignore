@@ -1,0 +1,18 @@
+# Python Virtual Environment
+.venv/
+ENV/
+venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Database and Log files
+*.log
+sqlite_history
